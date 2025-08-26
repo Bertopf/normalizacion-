@@ -4,6 +4,10 @@ Este proyecto modela un sistema académico donde se gestionan **estudiantes**, *
 
 ## 🗂️ Tablas
 
+
+<img width="861" height="530" alt="tablas_excel" src="https://github.com/user-attachments/assets/51b1b807-afb1-4007-9269-d83fa172bbe2" />
+
+
 ### 1. `ESTUDIANTES`
 | Columna       | Tipo   | Descripción                       |
 |---------------|--------|-----------------------------------|
@@ -92,3 +96,4 @@ Este proyecto modela un sistema académico donde se gestionan **estudiantes**, *
       FOREIGN KEY (id_student) REFERENCES estudiantes(id_student),
       FOREIGN KEY (id_course) REFERENCES cursos(id_course)
   );
+
